@@ -1,0 +1,30 @@
+identity:
+  name: "google-sheets-chart"
+  author: "margaret"
+  label:
+    en_US: "google-sheets-chart"
+    zh_Hans: "google-sheets-chart"
+    pt_BR: "google-sheets-chart"
+description:
+  human:
+    en_US: "A plugin to generate charts from Google Sheets."
+    zh_Hans: "A plugin to generate charts from Google Sheets."
+    pt_BR: "A plugin to generate charts from Google Sheets."
+  llm: "A plugin to generate charts from Google Sheets."
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+    human_description:
+      en_US: "A plugin to generate charts from Google Sheets."
+      zh_Hans: "A plugin to generate charts from Google Sheets."
+      pt_BR: "A plugin to generate charts from Google Sheets."
+    llm_description: "A plugin to generate charts from Google Sheets."
+    form: llm
+extra:
+  python:
+    source: tools/google-sheets-chart.py
